@@ -40,61 +40,26 @@
 .sv-cta{text-align:center;background:linear-gradient(160deg,#211d16,var(--surface));border:1px solid var(--line);border-radius:24px;padding:64px 24px}
 .sv-cta h2{font:500 clamp(34px,5vw,60px) var(--display);letter-spacing:-.03em;margin:14px 0}
 .sv-cta p{color:var(--muted);max-width:520px;margin:0 auto 28px;line-height:1.6}
-@media(max-width:1000px){.sv-hero{grid-template-columns:1fr}.sv-strip{grid-template-columns:repeat(3,1fr)}.sv-strip div{border-bottom:1px solid var(--line)}.sv-steps{grid-template-columns:1fr}.sv-step:after{display:none}.sv-card{grid-column:span 3}.sv-step:not(:last-child):after{display:none}}
+@media(max-width:1000px){.sv-hero{grid-template-columns:1fr;gap:8px}.sv-hero p.lead{max-width:650px}.sv-strip{grid-template-columns:repeat(3,1fr)}.sv-strip div{border-bottom:1px solid var(--line)}.sv-steps{grid-template-columns:1fr}.sv-step:after{display:none}.sv-card{grid-column:span 3}.sv-step:not(:last-child):after{display:none}}
 @media(max-width:700px){.sv-strip{grid-template-columns:repeat(2,1fr)}.sv-card{grid-column:span 6}.sv-hero{padding-top:36px}}
 
-.shelf-art {
-  display:grid;justify-items:center;align-content:center;gap:36px;padding:36px 0;
-  background:radial-gradient(ellipse at center,#66533e,#191c25 72%);
-  color:#dcc69b;font:16px Georgia,serif;letter-spacing:3px;
-}
-.shelf-art div {display:flex;justify-content:center;width:100%}
-.shelf-art img {width:27%;border-radius:6px;box-shadow:0 15px 30px #0008;transition:transform .35s}
-.shelf-art img:first-child {transform:translate(8%,5%) rotate(-10deg)}
-.shelf-art img:nth-child(2) {z-index:1;transform:translateY(-4%)}
-.shelf-art img:last-child {transform:translate(-8%,5%) rotate(10deg)}
-.shelf-art:hover img {transform:none}
-.shelf-art span:last-child {font:13px var(--body);letter-spacing:0}
-.reader {
-  --gold:#dcc69b;background:#0e1118;color:#f1efe8;border:1px solid #363945;
-  border-radius:18px;padding:clamp(16px,3vw,30px);box-shadow:0 24px 90px #b1813821;
-  width:100%;max-width:570px;justify-self:center;min-width:0;
-}
-.reader-brand,.download {display:flex;align-items:center;gap:10px}
-.reader-brand {font:20px Georgia,serif;color:var(--gold)}
-.reader-brand small {margin-left:auto;font:9px var(--body);letter-spacing:1px;color:#a8afbd}
-.views {margin:16px 0 24px;border-bottom:1px solid #303642}
-.reader button {cursor:pointer;background:none;color:#bbc0cc;border:0;font:600 13px var(--body);padding:12px}
-.reader button:focus-visible {outline:2px solid white;outline-offset:3px}
-.reader button:hover,.reader button[aria-pressed=true] {color:var(--gold);box-shadow:inset 0 -2px var(--gold)}
-.reader h2 {font-size:23px;letter-spacing:-.03em;margin:20px 0 16px}
-.covers {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;font-size:clamp(10px,2vw,13px);color:#bac1ce}
-.covers img,.download img {width:100%;border-radius:6px}
-.covers progress {display:block;width:100%;accent-color:var(--gold);height:9px;margin:10px 0 4px}
-.reader .simulate {background:var(--gold);color:#171922;border-radius:7px;width:100%;margin:22px 0 4px}
-.reader .simulate:hover {color:#171922;background:#f2dfb9}
-.reader p {font-size:13px;color:#bbc0cc}
-.reader [role=status] {text-align:center;margin-top:6px}
-.week {display:flex;justify-content:space-around;text-align:center;font-size:12px;align-items:end;margin:40px 0 24px}
-.week i {display:block;width:22px;margin:6px auto;background:var(--gold);border-radius:4px 4px 0 0}
-.download img {width:100px}
+.shelf-art {display:grid;align-content:center;justify-items:center;gap:22px;background:radial-gradient(ellipse,#493b29,#121315 75%);padding:36px 4%;color:var(--accent);font-size:13px}
+.shelf-art img {border:1px solid #ffffff26;border-radius:8px;box-shadow:0 16px 40px #0006;transition:transform .3s}
+.shelf-art:hover img {transform:scale(1.03)}
+.tour-note {font-size:13px;margin-bottom:18px}
 .sv-hero .actions {flex-wrap:wrap}
-.sv-hero + .section {padding-block:32px}
+.tour + .section {padding-block:48px}
 @media(max-width:700px){
   .sv-strip div:last-child {grid-column:1/-1}
   .sv-strip div {padding:16px}
   .sv-strip span {font-size:10px}
-  .reader-brand small {letter-spacing:0;font-size:8px}
-  .reader button {padding:12px 8px}
   .header nav {gap:clamp(7px,3vw,15px)}
   .sv-hero {gap:32px}
 }
-.reader {container-type:inline-size}
-#stats,#offline {min-height:calc(42.6cqw + 170px)}
 .tour figure {margin:0}
 .tour figure + figure {margin-top:48px}
 .tour figcaption {display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 20px;margin-bottom:16px}
-.tour h3 {font-size:24px;color:var(--accent)}
+.tour h2 {font-size:24px;color:var(--accent)}
 .tour figcaption p {font-size:15px}
 .tour figure a {display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:zoom-in}
 .tour figure a:hover {border-color:var(--accent)}

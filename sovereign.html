@@ -1,45 +1,14 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101112"><meta name="description" content="Sovereign — a manhwa and manhua tracker I built. Read anywhere, track everything, own your data."><title>Sovereign — Andrew</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="header"><a class="brand" href="index.html" aria-label="Andrew home">a<span>↗</span><i>ANDREW</i></a><nav aria-label="Main navigation"><a href="index.html" >Overview</a><a href="sovereign.html" aria-current="page">Sovereign</a><a href="build.html" >The build</a><a href="desk.html" >Desk & gear</a></nav><a class="github" href="https://github.com/andrewmmless">GitHub <span>↗</span></a></header><main id="main">
-<section class="wrap sv-hero"><div><span class="eyebrow"><span class="dot"></span> LIVE / INVITE ONLY</span><h1>Sovereign<em>.</em></h1><p class="lead">I used to track every manhwa and manhua chapter in a spreadsheet. Now I just read. Sovereign logs each chapter and remembers where I left off.</p><div class="actions"><a class="button primary" href="https://bitter-hat-7993.andrewmmless.workers.dev/">Open Sovereign <span>↗</span></a><a class="text-link" href="#screens">View screenshots <span>↓</span></a></div><div class="sv-badges"><span>Supabase</span><span>Cloudflare</span><span>Userscript</span><span>Offline app</span></div></div>
-<section class="reader" id="demo" aria-label="Interactive Sovereign demo">
-  <div class="reader-brand"><img src="sovereign-mark.svg" width="26" height="26" alt=""> Sovereign <small>DEMO · SAMPLE DATA</small></div>
-  <div class="views" hidden>
-    <button aria-pressed="true" aria-controls="shelf">My shelf</button>
-    <button aria-pressed="false" aria-controls="stats">Stats</button>
-    <button aria-pressed="false" aria-controls="offline">Offline</button>
-  </div>
-  <div id="shelf">
-    <h2>Continue reading</h2>
-    <div class="covers">
-      <div><img src="dusk.svg" alt="Dusk"><progress value="42" max="50" aria-label="Dusk progress"></progress><span>Ch. <b>42</b> / 50</span></div>
-      <div><img src="drift.svg" alt="Drift"><progress value="16" max="36" aria-label="Drift progress"></progress><span>Ch. <b>16</b> / 36</span></div>
-      <div><img src="bloom.svg" alt="Bloom"><progress value="73" max="80" aria-label="Bloom progress"></progress><span>Ch. <b>73</b> / 80</span></div>
-    </div>
-    <button class="simulate" hidden>Simulate reading Dusk · Ch. 43</button>
-    <p role="status">Try a chapter, then check your stats.</p>
-  </div>
-  <div id="stats" hidden>
-    <h2>This week</h2>
-    <div class="week"></div>
-    <p><strong></strong> chapters read this week</p>
-  </div>
-  <div id="offline" hidden>
-    <h2>Offline library</h2>
-    <div class="download"><img src="drift.svg" alt=""><div>Drift<p>Chapters 17–20</p></div></div>
-    <button class="simulate">Simulate saving 4 chapters</button>
-    <p role="status">This demo won’t download any files.</p>
-  </div>
-</section></section>
-<section class="wrap section tour" id="screens">
-  <div class="section-heading">
-    <div><span class="eyebrow">APP SCREENSHOTS</span><h2>Inside Sovereign</h2></div>
-    <p>Captured locally with fictional titles and sample activity.<br> Select a screenshot to see it full size.</p>
-  </div>
+<section class="wrap sv-hero"><div><span class="eyebrow"><span class="dot"></span> LIVE / INVITE ONLY</span><h1>Sovereign<em>.</em></h1></div><div><p class="lead">I used to track every manhwa and manhua chapter in a spreadsheet. Now I just read. Sovereign logs each chapter and remembers where I left off.</p><div class="actions"><a class="button primary" href="https://bitter-hat-7993.andrewmmless.workers.dev/">Open Sovereign <span>↗</span></a><a class="text-link" href="#trends">Reading trends <span>↓</span></a></div><div class="sv-badges"><span>Supabase</span><span>Cloudflare</span><span>Userscript</span><span>Offline app</span></div></div>
+</section>
+<section class="wrap tour" id="screens" aria-label="Sovereign screenshots">
+  <p class="tour-note" id="demo">Actual app · Sample titles and activity · Select an image to enlarge</p>
   <figure>
-    <figcaption><h3>My Shelf</h3><p>Pin a series and jump back to the chapter where you left off.</p></figcaption>
+    <figcaption><h2>My Shelf</h2><p>Pin a series and jump back to the chapter where you left off.</p></figcaption>
     <a href="sovereign-shelf.jpg"><img src="sovereign-shelf.jpg" width="1280" height="464" alt="Sovereign shelf with six pinned series, chapter links and a yearly goal"></a>
   </figure>
-  <figure>
-    <figcaption><h3>Reading trends</h3><p>Compare daily chapter counts, spot reading streaks and see which sites you use most.</p></figcaption>
+  <figure id="trends">
+    <figcaption><h2>Reading trends</h2><p>Compare daily chapter counts, spot reading streaks and see which sites you use most.</p></figcaption>
     <a href="sovereign-stats.jpg"><img loading="lazy" src="sovereign-stats.jpg" width="1280" height="610" alt="Daily chapter chart, 12-week activity calendar and totals by source"></a>
   </figure>
 </section>
