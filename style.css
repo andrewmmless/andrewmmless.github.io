@@ -91,3 +91,11 @@
 }
 .reader {container-type:inline-size}
 #stats,#offline {min-height:calc(42.6cqw + 170px)}
+.tour figure {margin:0}
+.tour figure + figure {margin-top:48px}
+.tour figcaption {display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 20px;margin-bottom:16px}
+.tour h3 {font-size:24px;color:var(--accent)}
+.tour figcaption p {font-size:15px}
+.tour figure a {display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:zoom-in}
+.tour figure a:hover {border-color:var(--accent)}
+.tour img {width:100%}
