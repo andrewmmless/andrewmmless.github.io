@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 250">
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#752941"/><stop offset=".62" stop-color="#ffbd79"/></linearGradient>
+ <path fill="url(#sky)" d="M0 0h180v250H0z"/>
+ <circle cx="90" cy="90" r="55" fill="#ffbd79"/>
+ <circle cx="90" cy="90" r="64" fill="none" stroke="#ffbd79"/>
+ <path fill="#752941" d="M0 92L50 124L86 88L120 130L180 81V200H0Z"/>
+ <path fill="#36192e" d="M68 142V77H57L78 58H70L90 39L110 58H102L123 77H112V142Z M0 110L49 147L96 129L148 141L180 113V250H0Z"/>
+ <path fill="#080c18" d="M0 140L61 174L111 161L180 134V250H0Z"/>
+ <path fill="#ffbd79" d="M90 172l4 9-4 9-4-9Z"/>
+ <text x="93" y="218" text-anchor="middle" font-family="Georgia,serif" font-size="24" letter-spacing="4" fill="#fff5df">DUSK</text>
+</svg>
