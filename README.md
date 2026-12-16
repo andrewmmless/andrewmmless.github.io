@@ -1,8 +1,10 @@
 # Andrew — personal portfolio
 
-A responsive, four-page static site for GitHub Pages. No build step or package installation required.
+A responsive, static site for GitHub Pages. No build step or package installation required.
 
 - `index.html`: introduction, Wayfarer RPG, and setup highlights.
+- `projects.html`: project directory and development timeline.
+- `wayfarer.html`: Wayfarer RPG project page and play link.
 - `sovereign.html`: the Sovereign manhwa tracker project page.
 - `build.html`: PC overview and expandable component manifest.
 - `desk.html`: daily peripherals, other devices, and extra owned gear.

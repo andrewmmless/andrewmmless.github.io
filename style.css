@@ -64,3 +64,27 @@
 .tour figure a {display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:zoom-in}
 .tour figure a:hover {border-color:var(--accent)}
 .tour img {width:100%}
+
+.page-intro > .text-link {margin-top:14px}
+.catalog-section {padding-bottom:10px}
+.project-catalog {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.catalog-card {display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.catalog-card .game-art,.catalog-card .shelf-art {min-height:0;aspect-ratio:2/1}
+.catalog-copy {display:flex;flex:1;flex-direction:column;padding:clamp(20px,3vw,32px)}
+.catalog-copy h3 {font-size:32px;margin-bottom:12px}
+.catalog-copy p {font-size:14px}
+.catalog-copy .actions {flex-wrap:wrap;gap:10px 20px;margin-top:auto;padding-top:22px}
+.catalog-copy small {font-size:11px;color:var(--muted)}
+.project-timeline {position:relative;list-style:none;margin:0;padding:0}
+.project-timeline li {display:grid;grid-template-columns:160px minmax(0,1fr);gap:30px;border-top:1px solid var(--line);padding:24px 0}
+.project-timeline li:last-child {border-bottom:1px solid var(--line)}
+.project-timeline time {color:var(--accent);font-size:14px;padding-top:4px}
+.project-timeline h3 {font-size:25px;margin-bottom:8px}
+.project-timeline h3 a:hover {color:var(--accent)}
+.project-timeline p {font-size:14px}
+@media(max-width:700px) {
+  .project-catalog {grid-template-columns:1fr}
+  .project-timeline li {grid-template-columns:1fr;gap:12px}
+}
+.project-back {padding-top:30px}
+.project-back + .sv-hero {padding-top:20px}
