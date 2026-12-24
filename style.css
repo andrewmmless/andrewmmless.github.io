@@ -93,7 +93,12 @@
 /* Tighter pages */
 .section{padding-block:56px}.project-copy h3{margin-bottom:18px}
 @media(min-width:800px){.sv-time{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-left:0}.sv-time:before,.sv-t:before{display:none}.sv-t{margin:0}}
-@media(max-width:700px){.section{padding-block:36px}.sv-card{padding:18px}.sv-ico{display:none}.sv-t{padding:16px}.device-grid article{padding:18px}.world-shots{gap:14px;margin-bottom:0}}
+@media(max-width:700px){.section{padding-block:36px}.sv-card{padding:18px}.sv-ico{display:none}.sv-t{padding:16px}.device-grid article{padding:18px}.world-shots{gap:14px;margin-bottom:32px}}
 @media(max-width:700px){.sv-bento{gap:10px}.sv-card{padding:14px}.sv-card p{font-size:12px;line-height:1.55}.sv-card h3{font-size:17px}.device-visual{display:none}.gear-card{padding:20px}.specs>div{padding-block:9px}}
 .device-visual.phone,.device-visual.tablet{display:flex;align-items:center;justify-content:center}.device-visual.phone i,.device-visual.tablet i{display:block;border:5px solid #56585b;background:linear-gradient(145deg,#3a3021,#17181a);height:110px}.device-visual.phone i{width:56px;border-radius:14px}.device-visual.tablet i{width:146px;border-radius:12px}@media(max-width:700px){.device-visual.phone,.device-visual.tablet{display:none}}
-@media(min-width:900px){.device-grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){.device-grid:has(.device-visual){grid-template-columns:repeat(4,1fr)}}
+.world-shots.classes{margin:24px 0 0}.sv-strip:has(+.classes){grid-template-columns:repeat(4,1fr)}@media(max-width:700px){.sv-strip:has(+.classes){grid-template-columns:1fr 1fr}}
+footer small a,.sv-t p a{text-decoration:underline;overflow-wrap:anywhere}
+.game-art.plain:after{display:none}
+.recaps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.recaps img{width:100%;border:1px solid var(--line);border-radius:14px}@media(max-width:700px){.recaps{gap:8px}.recaps img{border-radius:8px}}
+.section:has(>.world-shots:not(.classes)){padding-top:0}

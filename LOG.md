@@ -2,6 +2,11 @@
 
 What was done and by which AI, newest first.
 
+## 2026-12-24 · Plain wording, more on both projects
+- **By:** Claude
+- Removed slogans; email is the contact; new Sovereign card art and recap cards; class lineup, story shots and more features on Wayfarer.
+- **Checked:** every page at 1280 and 390 wide. **Pushed:** `main`, live.
+
 ## 2026-12-24 · Exact Artisan pad name
 - **By:** Claude
 - Gear page now says Artisan FX Zero Soft XL, Daidai Orange (retailer listings, model FX-ZR-SF-XL-D). **Pushed:** `main`, live.

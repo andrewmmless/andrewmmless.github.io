@@ -20,6 +20,7 @@ Preview locally with `python3 -m http.server 8000` from this directory.
 - `o11-vision.jpg`: manufacturer case reference image from https://lian-li.com/product/o11-vision-compact/ . This is explicitly labeled as a manufacturer image, not a photograph of Andrew's assembled PC.
 - `wayfarer-*.jpg`: screenshots of Wayfarer run locally.
 - `sovereign-*.jpg`: screenshots of Sovereign run locally with made-up titles and activity.
+- `sovereign-card.jpg`: project art made from those covers.
 - `dusk.svg`, `drift.svg`, `bloom.svg`: made-up covers used in those screenshots.
 - Device silhouettes on the gear page are decorative CSS illustrations, not product photographs.
 
