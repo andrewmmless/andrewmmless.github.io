@@ -1,6 +1,6 @@
 # Portfolio website: rules for every AI
 
-Andrew's personal portfolio about his professional life and projects. A static site on GitHub Pages: https://andrewmmless.github.io/
+Andrew's personal mini site showing his projects and gear. A static site on GitHub Pages: https://andrewmmless.github.io/
 
 <!-- standard-files:start. Same text in every project. Change it in the brain repo's template/AGENTS.md first. -->
 ## Project files
