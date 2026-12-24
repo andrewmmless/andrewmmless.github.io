@@ -4,7 +4,7 @@ What was done and by which AI, newest first.
 
 ## 2026-12-24 · Controller moved to peripherals
 - **By:** Claude
-- DualSense is now a line under Input & control, not its own card. Device cards are four across on desktop.
+- DualSense is now a line under Input & control, not its own card, with the 8BitDo Ultimate 2C for Switch 2. Device cards are four across on desktop.
 - **Checked:** gear page screenshot at desktop width. **Pushed:** `main`, live.
 
 ## 2026-12-24 · Discord contact, iPhone and iPad
