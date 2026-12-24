@@ -2,6 +2,10 @@
 
 What was done and by which AI, newest first.
 
+## 2026-12-24 · Larger text
+- **By:** Claude
+- Andrew said text looked smaller. Undid the phone-only shrinking and raised 11-14px text by 2px. **Pushed:** `main`, live.
+
 ## 2026-12-24 · Overview reverted
 - **By:** Claude
 - Andrew disliked the four-tile overview; restored the previous one. **Pushed:** `main`, live.
