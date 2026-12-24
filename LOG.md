@@ -2,6 +2,10 @@
 
 What was done and by which AI, newest first.
 
+## 2026-12-24 · Exact Artisan pad name
+- **By:** Claude
+- Gear page now says Artisan FX Zero Soft XL, Daidai Orange (retailer listings, model FX-ZR-SF-XL-D). **Pushed:** `main`, live.
+
 ## 2026-12-24 · Controller moved to peripherals
 - **By:** Claude
 - DualSense is now a line under Input & control, not its own card, with the 8BitDo Ultimate 2C for Switch 2. Device cards are four across on desktop.
