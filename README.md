@@ -21,7 +21,6 @@ Preview locally with `python3 -m http.server 8000` from this directory.
 - `wayfarer-*.jpg`: screenshots of Wayfarer run locally.
 - `sovereign-*.jpg`: screenshots of Sovereign run locally with made-up titles and activity.
 - `dusk.svg`, `drift.svg`, `bloom.svg`: made-up covers used in those screenshots.
-- `wayfarer-landscape.svg`: the earlier Wayfarer illustration, no longer used.
 - Device silhouettes on the gear page are decorative CSS illustrations, not product photographs.
 
 ## Content notes

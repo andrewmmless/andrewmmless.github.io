@@ -96,3 +96,4 @@
 @media(max-width:700px){.section{padding-block:36px}.sv-card{padding:18px}.sv-ico{display:none}.sv-t{padding:16px}.device-grid article{padding:18px}.world-shots{gap:14px;margin-bottom:0}}
 @media(max-width:700px){.sv-bento{gap:10px}.sv-card{padding:14px}.sv-card p{font-size:12px;line-height:1.55}.sv-card h3{font-size:17px}.device-visual{display:none}.gear-card{padding:20px}.specs>div{padding-block:9px}}
 @media(max-width:700px){.controller-mark{display:none}}
+.device-visual.phone,.device-visual.tablet{display:flex;align-items:center;justify-content:center}.device-visual.phone i,.device-visual.tablet i{display:block;border:5px solid #56585b;background:linear-gradient(145deg,#3a3021,#17181a);height:110px}.device-visual.phone i{width:56px;border-radius:14px}.device-visual.tablet i{width:146px;border-radius:12px}@media(max-width:700px){.device-visual.phone,.device-visual.tablet{display:none}}

@@ -2,6 +2,12 @@
 
 What was done and by which AI, newest first.
 
+## 2026-12-24 · Discord contact, iPhone and iPad
+- **By:** Claude
+- Sovereign page names Discord for codes; iPhone and iPad added to gear; deleted the planning files and old Wayfarer drawing with Andrew's OK.
+- **Checked:** pages at 1280 and 390 wide.
+- **Pushed:** `main`, live.
+
 ## 2026-12-24 · Showcase refreshed
 - **By:** Claude
 - New numbers, text and screenshots for both projects; timeline; Cloud III as headset. Larger small text, link previews, a 404 page, shorter pages.
