@@ -2,6 +2,11 @@
 
 What was done and by which AI, newest first.
 
+## 2026-12-24 · Overview rebuilt
+- **By:** Claude
+- Short intro and four tiles (Wayfarer, Sovereign, PC, desk); removed the repeated sections. Added an interests line with Andrew's OK.
+- **Checked:** 1280 and 390 wide screenshots. **Pushed:** `main`, live.
+
 ## 2026-12-24 · Text in Andrew's voice
 - **By:** Claude
 - Rewrote page text casually. **Checked:** pages load at 1280 and 390 wide. **Pushed:** `main`, live.
