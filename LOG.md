@@ -2,6 +2,10 @@
 
 What was done and by which AI, newest first.
 
+## 2026-12-24 · Text in Andrew's voice
+- **By:** Claude
+- Rewrote page text casually. **Checked:** pages load at 1280 and 390 wide. **Pushed:** `main`, live.
+
 ## 2026-12-24 · Plain wording, more on both projects
 - **By:** Claude
 - Removed slogans; email is the contact; new Sovereign card art and recap cards; class lineup, story shots and more features on Wayfarer.
