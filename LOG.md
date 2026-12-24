@@ -2,6 +2,10 @@
 
 What was done and by which AI, newest first.
 
+## 2026-12-24 · Overview reverted
+- **By:** Claude
+- Andrew disliked the four-tile overview; restored the previous one. **Pushed:** `main`, live.
+
 ## 2026-12-24 · Overview rebuilt
 - **By:** Claude
 - Short intro and four tiles (Wayfarer, Sovereign, PC, desk); removed the repeated sections.
