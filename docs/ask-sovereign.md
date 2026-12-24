@@ -1,5 +1,7 @@
 # Sovereign: what only Andrew can answer
 
+Answered 2026-12-24: Andrew said to do it all, so the recommended answers were used.
+
 Write after each arrow. "yes" takes the recommendation.
 
 1. The page says "45+ hours built". What number now, or drop it? (Recommended: drop it.) →

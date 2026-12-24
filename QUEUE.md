@@ -5,9 +5,10 @@ Only what is still open. Finished items go to `LOG.md`. Rules: `AGENTS.md`.
 ## In progress
 
 ## Next
-- **Update the showcase with current stats** (asked 2026-12-24): steps in `docs/update-plan.md`.
 
 ## Waiting on Andrew
-- Answer `docs/ask-sovereign.md`, `docs/ask-wayfarer.md` and the gear questions asked in chat.
+- Whether to delete the answered `docs/ask-*.md`, `docs/update-plan.md` and the unused `wayfarer-landscape.svg`.
+- How should people ask for a Sovereign code? The site says "ask me" with no contact shown.
+- Add the iPhone and iPad to the gear page?
 
 ## Ideas, not started

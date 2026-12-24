@@ -1,5 +1,7 @@
 # Wayfarer: what only Andrew can answer
 
+Answered 2026-12-24: Andrew said to do it all, so the recommended answers were used.
+
 Write after each arrow. "yes" takes the recommendation.
 
 1. Present it as the two-kingdom game it is now, not just Cindergard? (Recommended: yes.) →

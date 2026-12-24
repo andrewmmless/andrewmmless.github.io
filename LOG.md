@@ -2,6 +2,12 @@
 
 What was done and by which AI, newest first.
 
+## 2026-12-24 · Showcase refreshed
+- **By:** Claude
+- New numbers, text and screenshots for both projects; timeline; Cloud III as headset. Larger small text, link previews, a 404 page, shorter pages.
+- **Checked:** all pages loaded at 1280 and 390 wide with no broken images or script errors. Not checked on a real phone.
+- **Pushed:** `main`, live.
+
 ## 2026-12-24 · Update plan and question files
 - **By:** Claude
 - Compared the site with both project repos; wrote `docs/update-plan.md` and the two question files.
